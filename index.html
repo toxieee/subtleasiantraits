@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="max-image-preview:large">
+    <title>Subtle Asian Traits</title>
+    <link rel="icon" href="assets/favicon-32x32.png" sizes="32x32">
+    <link rel="icon" href="assets/favicon-192x192.png" sizes="192x192">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon-180x180.png">
+    <meta name="msapplication-TileImage" content="assets/mstile-270x270.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-primary: #FF5E5E;
+            --color-secondary: #FFD886;
+            --color-text: #3D4246;
+            --color-accent: #69727B;
+            --font-lato: "Lato", sans-serif;
+            --font-system: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+            --container-max-width: 1140px;
+            --widgets-spacing: 20px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: #ffffff;
+            color: #333333;
+            font-family: var(--font-system);
+            font-size: 1rem;
+            font-weight: 400;
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border: none;
+            box-shadow: none;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        p {
+            margin-top: 0;
+            margin-bottom: 0.9rem;
+        }
+
+        strong {
+            font-weight: bolder;
+        }
+
+        .screen-reader-text {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+
+        /* Header */
+        .site-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding-block-start: 1rem;
+            padding-block-end: 1rem;
+            background-color: #ffffff;
+        }
+
+        .site-header .header-inner {
+            width: 90%;
+            max-width: 100%;
+            margin-inline: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .site-header .site-logo img {
+            width: 10vh;
+            max-width: 10vh;
+            height: auto;
+            display: block;
+        }
+
+        /* Shared Container */
+        .section-container {
+            max-width: var(--container-max-width);
+            margin-left: auto;
+            margin-right: auto;
+            display: flex;
+        }
+
+        .column-inner {
+            width: 100%;
+            padding: 10px;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background-color: transparent;
+            background-image: linear-gradient(180deg, #FF8B8B 0%, #ECD3D9 100%);
+            padding: 9%;
+            transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+        }
+
+        .hero-section .column-inner {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero-title {
+            margin: 0 0 var(--widgets-spacing) 0;
+            padding: 0;
+            color: #FFFFFF;
+            font-size: 59px;
+            font-weight: 500;
+            line-height: 1;
+            text-align: center;
+            text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-button {
+            display: inline-block;
+            background-color: var(--color-primary);
+            color: #FFFFFF;
+            fill: #FFFFFF;
+            font-family: var(--font-lato);
+            font-size: 18px;
+            font-weight: 600;
+            line-height: 1;
+            padding: 15px 30px;
+            border-radius: 3px;
+            text-align: center;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        .hero-button:hover,
+        .hero-button:focus {
+            background-color: #FF0000;
+            color: #FFFFFF;
+            transform: scale(1.1);
+        }
+
+        /* Content Section */
+        .content-section {
+            padding: 0 10%;
+        }
+
+        .content-section .column-inner {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .widget {
+            display: flow-root;
+        }
+
+        .widget-inner {
+            display: flow-root;
+        }
+
+        .widget:not(:last-child) {
+            margin-bottom: var(--widgets-spacing);
+        }
+
+        .divider-wrap {
+            text-align: center;
+            padding-block-start: 10px;
+            padding-block-end: 10px;
+            display: flex;
+        }
+
+        .divider-separator {
+            display: flex;
+            width: 30%;
+            margin: 0 auto;
+            border-top: 3px solid var(--color-primary);
+        }
+
+        .mission-text {
+            text-align: center;
+            font-family: var(--font-lato);
+            font-size: 18px;
+            font-weight: 400;
+        }
+
+        .mission-text .widget-inner,
+        .about-body .widget-inner {
+            margin: 0 0 -2% 0;
+            padding: 0;
+        }
+
+        .section-heading {
+            text-align: center;
+            font-family: var(--font-lato);
+            font-size: 36px;
+            font-weight: 600;
+            color: var(--color-accent);
+        }
+
+        .about-body {
+            text-align: left;
+            font-family: var(--font-lato);
+            font-size: 18px;
+            font-weight: 400;
+        }
+
+        .spacer {
+            height: 25px;
+        }
+
+        /* Press Logos Section */
+        .press-section {
+            padding: 0 10%;
+        }
+
+        .press-section .section-container {
+            min-height: 20px;
+            align-items: center;
+        }
+
+        .press-col {
+            width: 16.666%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .press-col .column-inner {
+            text-align: center;
+        }
+
+        .press-widget {
+            padding: 30% 0;
+            text-align: center;
+        }
+
+        .press-widget a {
+            display: inline-block;
+        }
+
+        .press-widget img {
+            display: inline-block;
+            vertical-align: middle;
+        }
+
+        .press-widget--atlantic img {
+            width: 70%;
+        }
+
+        .press-widget--abc {
+            padding: 5% 0 0 0;
+        }
+
+        .press-widget--abc img {
+            width: 50%;
+            border-radius: 0%;
+        }
+
+        /* Social Icons Section */
+        .social-section {
+            padding: 0 10%;
+        }
+
+        .social-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .social-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: #FFFFFF;
+            color: var(--color-accent);
+            cursor: pointer;
+            transition: opacity 0.3s;
+        }
+
+        .social-icon:hover {
+            opacity: 0.9;
+        }
+
+        .social-icon svg {
+            width: 25px;
+            height: 25px;
+            fill: var(--color-accent);
+            display: block;
+        }
+
+        /* Footer */
+        .site-footer {
+            padding-block-start: 1rem;
+            padding-block-end: 1rem;
+            background-color: #ffffff;
+        }
+
+        .site-footer .footer-inner {
+            max-width: var(--container-max-width);
+            margin-inline: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .site-footer .site-description,
+        .site-footer .copyright p {
+            margin: 0;
+            font-family: var(--font-system);
+            font-size: 1rem;
+            font-weight: 400;
+            line-height: 1.5;
+            color: #333333;
+            text-align: center;
+        }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 1024px) {
+            .section-container,
+            .site-footer .footer-inner {
+                max-width: 1024px;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .section-container,
+            .site-footer .footer-inner {
+                max-width: 767px;
+            }
+
+            .press-section .section-container {
+                flex-direction: column;
+            }
+
+            .press-col {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header id="site-header" class="site-header">
+        <div class="header-inner">
+            <div class="site-branding">
+                <div class="site-logo">
+                    <a href="https://subtleasiantraits.com/" class="custom-logo-link" rel="home" aria-current="page">
+                        <img
+                            width="680"
+                            height="453"
+                            src="assets/sat-logo.jpg"
+                            class="custom-logo"
+                            alt="Subtle Asian Traits"
+                            decoding="async"
+                        >
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main id="content" class="site-main">
+
+        <section class="hero-section">
+            <div class="section-container">
+                <div class="column-inner">
+                    <h1 class="hero-title">SUBTLE ASIAN TRAITS</h1>
+                    <a class="hero-button" href="https://www.facebook.com/groups/1343933772408499/">Visit Group</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="section-container">
+                <div class="column-inner">
+                    <div class="widget">
+                        <div class="divider-wrap">
+                            <span class="divider-separator"></span>
+                        </div>
+                    </div>
+
+                    <div class="widget mission-text">
+                        <div class="widget-inner">
+                            <p>Our mission is to connect Asian individuals globally and create a community that celebrates the similarities and differences within Asian culture and sub-cultures.</p>
+                        </div>
+                    </div>
+
+                    <div class="widget">
+                        <div class="divider-wrap">
+                            <span class="divider-separator"></span>
+                        </div>
+                    </div>
+
+                    <div class="widget section-heading">
+                        <div class="widget-inner">
+                            <p>About us</p>
+                        </div>
+                    </div>
+
+                    <div class="widget about-body">
+                        <div class="widget-inner">
+                            <p><strong>Subtle Asian Traits</strong> was created in September 2018 after seeing the gap in the internet for a place where all Asians could personally share their shared experiences in a light-hearted format without judgement. As a group of friends who met at a weekend language school we always had Asian related jokes about our unique shared experiences that we would share together. We saw there had been plenty of Asian pages but they all had a feeling of disconnectedness, nothing like the intimacy a group page could offer. We felt that this page would provide us with a sense of confidence for once in our lives, safe from any judgement by others. We wanted a place where we could openly discuss our different upbringings and instead of burying it away, and finally do the opposite, to be proud of it.</p>
+                        </div>
+                    </div>
+
+                    <div class="widget">
+                        <div class="spacer"></div>
+                    </div>
+
+                    <div class="widget section-heading">
+                        <div class="widget-inner">
+                            <p>As featured in</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="press-section">
+            <div class="section-container">
+                <div class="press-col">
+                    <div class="column-inner">
+                        <div class="press-widget">
+                            <a href="https://www.nytimes.com/2018/12/11/world/australia/subtle-asian-traits-facebook-group.html">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/NewYorkTimes.svg/1280px-NewYorkTimes.svg.png" alt="" loading="lazy">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="press-col">
+                    <div class="column-inner">
+                        <div class="press-widget">
+                            <a href="https://www.bbc.com/news/world-australia-46394931">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/BBC_logo_%281997-2021%29.svg/1280px-BBC_logo_%281997-2021%29.svg.png" alt="" loading="lazy">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="press-col">
+                    <div class="column-inner">
+                        <div class="press-widget press-widget--atlantic">
+                            <a href="https://www.theatlantic.com/technology/archive/2018/12/the-asian-identity-according-to-subtle-asian-traits/579037/">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/The-Atlantic-logo-vector.svg/1280px-The-Atlantic-logo-vector.svg.png" alt="" loading="lazy">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="press-col">
+                    <div class="column-inner">
+                        <div class="press-widget">
+                            <a href="https://www.huffingtonpost.com.au/entry/subtle-asian-traits-has-changed-facebook_au_5d89f311e4b0938b59342b5f">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/HuffPost.svg/1280px-HuffPost.svg.png" alt="" loading="lazy">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="press-col">
+                    <div class="column-inner">
+                        <div class="press-widget">
+                            <a href="https://www.scmp.com/lifestyle/entertainment/article/3113214/subtle-asian-traits-facebook-group-founders-its-surprise">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/SCMP_logo.svg/1280px-SCMP_logo.svg.png" alt="" loading="lazy">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="press-col">
+                    <div class="column-inner">
+                        <div class="press-widget press-widget--abc">
+                            <a href="https://www.abc.net.au/news/2021-12-23/subtle-asian-traits-facebook-group-tv-series/100494878">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Australian_Broadcasting_Corporation_logo_%281974-%29.svg/1280px-Australian_Broadcasting_Corporation_logo_%281974-%29.svg.png" alt="" loading="lazy">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="social-section">
+            <div class="section-container">
+                <div class="column-inner">
+                    <div class="social-grid">
+                        <a class="social-icon" href="https://facebook.com/subtleasiantraitsandco" target="_blank" rel="noopener">
+                            <span class="screen-reader-text">Facebook</span>
+                            <svg viewBox="0 0 512 512" aria-hidden="true">
+                                <path d="M504 256C504 119 393 8 256 8S8 119 8 256c0 123.78 90.69 226.38 209.25 245V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.41 19.12-40.41 38.73V256h68.78l-11 71.69h-57.78V501C413.31 482.38 504 379.78 504 256z"/>
+                            </svg>
+                        </a>
+
+                        <a class="social-icon" href="https://instagram.com/subtleasiantraits" target="_blank" rel="noopener">
+                            <span class="screen-reader-text">Instagram</span>
+                            <svg viewBox="0 0 448 512" aria-hidden="true">
+                                <path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/>
+                            </svg>
+                        </a>
+
+                        <a class="social-icon" href="https://youtube.com/c/subtleasiantraits" target="_blank" rel="noopener">
+                            <span class="screen-reader-text">Youtube</span>
+                            <svg viewBox="0 0 576 512" aria-hidden="true">
+                                <path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="site-footer" class="site-footer">
+        <div class="footer-inner">
+            <div class="site-branding">
+                <p class="site-description">Subtle Asian Traits</p>
+            </div>
+            <div class="copyright">
+                <p>All rights reserved</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
